@@ -1,0 +1,6 @@
+{
+  "application": "Polymarket MEV Bot",
+  "version": "v3.1.2",
+  "platform": "Windows x64",
+  "autoBackup": true
+}
